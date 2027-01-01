@@ -21,6 +21,10 @@ For the whole PC and not only games, choose **All the time** in the top left men
 
 **Turbo** also lowers the screen resolution until the game ends. That helps most on a slow graphics chip, and the picture is less sharp meanwhile. Press it before you start the game.
 
+## Arrange the dock
+
+Hold an icon in the dock and drag it to where you want it. This works for the Start button and for open apps as well. The recycle bin stays at the end.
+
 ## A faster start and more space
 
 **Settings > Speed** lists the apps that start with Windows, with a switch for each. Apps that were set up for everybody on the PC need an administrator: **More in Windows** opens that list.
