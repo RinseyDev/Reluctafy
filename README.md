@@ -17,9 +17,21 @@ Press **Game boost** in the control centre once. From then on it starts with you
 
 It also lowers the heaviest graphics settings of GTA V and FiveM, such as reflections and soft shadows. Restart the game once for that. Boost off puts your own settings back, and **Fast graphics in GTA V and FiveM** in the top left menu under Game and PC boost turns only this part off.
 
-For the whole PC and not only games, choose **All the time** in the top left menu under Game and PC boost. Apps you are not using then make room for the one you are. **Apps that start with Windows** in the same menu opens the list where you can switch them off.
+For the whole PC and not only games, choose **All the time** in the top left menu under Game and PC boost. Apps you are not using then make room for the one you are. The boost also notices an unknown app that keeps the processor busy in the background, and lets the app in front go first.
 
 **Turbo** also lowers the screen resolution until the game ends. That helps most on a slow graphics chip, and the picture is less sharp meanwhile. Press it before you start the game.
+
+## A faster start and more space
+
+**Settings > Speed** lists the apps that start with Windows, with a switch for each. Apps that were set up for everybody on the PC need an administrator: **More in Windows** opens that list.
+
+**Free up space** on the same page shows how much old temporary files, crash reports and shader caches take up, and asks before it deletes anything. Temporary files have to be untouched for a week, and files in use stay. Shader caches are off at first, because games may stutter while they build new ones.
+
+## Small helpers
+
+- The **microphone** in the top bar mutes every microphone of the PC. It is red while you are muted.
+- Type a sum such as `25*4` or `80-15%` in the Start menu and press Enter to copy the answer.
+- **Settings > What's new** lists the changes of every version.
 
 ## Install
 
