@@ -25,6 +25,20 @@ For the whole PC and not only games, choose **All the time** in the top left men
 
 Hold an icon in the dock and drag it to where you want it. This works for the Start button and for open apps as well. The recycle bin stays at the end.
 
+## Notifications
+
+Notifications slide in below the top bar. Click one to open it, use its buttons, or close it with the cross. Click the clock for all of them, **Clear all** and Windows' calendar. A red dot at the clock means there is something new.
+
+- Over a full-screen game or film nothing slides in. Notifications wait in the list.
+- Notifications with a box to answer in, a download or a call still use Windows' own banner.
+- **Settings > Extras > Mac-style notifications** switches back to Windows' own.
+
+What is in your notifications is never saved and never leaves your PC.
+
+## Windows pour into the dock
+
+Minimised windows pour into their dock icon and out again when you click it. Windows has one setting for all such animations, so its own ones for minimising and maximising are off meanwhile. **Settings > Extras > Windows pour into the dock** turns this off.
+
 ## A faster start and more space
 
 **Settings > Speed** lists the apps that start with Windows, with a switch for each. Apps that were set up for everybody on the PC need an administrator: **More in Windows** opens that list.
