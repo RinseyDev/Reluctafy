@@ -15,7 +15,9 @@ A light Mac-style dock, top bar and Start menu for Windows 11.
 
 Press **Game boost** in the control centre once. From then on it starts with your game and ends with it: busy background apps get fewer processor cores, less power and less memory. Your settings come back afterwards.
 
-It also lowers the heaviest graphics settings of GTA V and FiveM, such as reflections and soft shadows. Restart the game once for that. Boost off puts your own settings back, and **Fast graphics in GTA V and FiveM** in the top left menu under Game boost turns only this part off.
+It also lowers the heaviest graphics settings of GTA V and FiveM, such as reflections and soft shadows. Restart the game once for that. Boost off puts your own settings back, and **Fast graphics in GTA V and FiveM** in the top left menu under Game and PC boost turns only this part off.
+
+For the whole PC and not only games, choose **All the time** in the top left menu under Game and PC boost. Apps you are not using then make room for the one you are. **Apps that start with Windows** in the same menu opens the list where you can switch them off.
 
 **Turbo** also lowers the screen resolution until the game ends. That helps most on a slow graphics chip, and the picture is less sharp meanwhile. Press it before you start the game.
 
